@@ -121,7 +121,7 @@ pip-requirements-parser==32.0.1
     # via
     #   -c requirements-dev.txt
     #   cyclonedx-bom
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   -c requirements-dev.txt
     #   smartdrive-guardian-ai (pyproject.toml)
