@@ -41,7 +41,7 @@ comtypes==1.5.0 ; sys_platform == 'win32'
     #   pyttsx3
 cyclonedx-bom==9.0.0
     # via smartdrive-guardian-ai (pyproject.toml)
-cyclonedx-python-lib==11.12.0
+cyclonedx-python-lib==11.13.0
     # via
     #   -c requirements-dev.txt
     #   cyclonedx-bom
