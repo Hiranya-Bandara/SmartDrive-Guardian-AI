@@ -29,7 +29,7 @@ numpy==2.5.5
     #   scipy
 pillow==13.0.0
     # via reportlab
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via smartdrive-guardian-ai (pyproject.toml)
 pydantic==2.14.4
     # via smartdrive-guardian-ai (pyproject.toml)

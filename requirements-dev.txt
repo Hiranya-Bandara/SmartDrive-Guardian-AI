@@ -101,7 +101,7 @@ pip-audit==2.10.1
     # via smartdrive-guardian-ai (pyproject.toml)
 pip-requirements-parser==32.0.1
     # via pip-audit
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   smartdrive-guardian-ai (pyproject.toml)
     #   pip-audit
