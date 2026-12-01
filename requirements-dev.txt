@@ -881,7 +881,7 @@ pywin32==312 ; sys_platform == 'win32'
     # via
     #   pypiwin32
     #   pyttsx3
-reportlab==5.1.1
+reportlab==5.1.2
     # via smartdrive-guardian-ai (pyproject.toml)
 requests==2.34.2
     # via
